@@ -78,8 +78,3 @@ The solution includes regression coverage for temporal cutoffs, pending reports,
 | `code/dashboard/` | React + TypeScript + Vite dashboard |
 | `code/evaluation/` | Independent evaluator and generated reports |
 | `dataset/` | Evidence databases, briefs, creative assets, and requests |
-
-
-## License
-
-This repository contains the MarketIQ AI implementation and the supplied synthetic dataset. Add the license required by your organization before publishing it publicly.
