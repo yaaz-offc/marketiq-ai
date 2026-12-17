@@ -1,0 +1,27 @@
+﻿# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Generated local outputs
+output.csv
+output_candidate.csv
+code.zip
+
+# Python and Node artifacts
+__pycache__/
+*.pyc
+.venv/
+code/dashboard/node_modules/
+code/dashboard/dist/
+
+# Local investigation files
+_case_probe.py
+_contrib.py
+_inspect_cases.py
+_modes.py
+_pattern_probe.py
+_sample_diff.py
+_schema_probe.py
+_terms.py
+scratch/
