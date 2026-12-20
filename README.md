@@ -2,6 +2,8 @@
 
 Evidence-backed campaign budget intelligence for marketing teams.
 
+[![CI](https://github.com/yaaz-offc/marketiq-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/yaaz-offc/marketiq-ai/actions/workflows/ci.yml)
+
 MarketIQ AI turns campaign history, creative metadata, A/B tests, scope limits, and reporting snapshots into defensible allocation plans. It is deterministic by default, respects each request's `as_of` cutoff, and can optionally use an LLM only to improve rationale wording. Allocation, metrics, evidence retrieval, and constraint validation remain deterministic.
 
 ## What it does
@@ -68,6 +70,8 @@ Open the Vite URL shown in the terminal. The API exposes health, overview, case 
 ## Validation
 
 The solution includes regression coverage for temporal cutoffs, pending reports, ineligible and uncapped scopes, signed ad-limit contributions, snapshot supersession, secondary metrics, A/B comparisons, LLM fallback and retry behavior, CSV schema, and dashboard API responses. The latest validated run produced 500/500 evaluator passes and 17/17 test passes.
+
+GitHub Actions runs the full offline test suite on every push and pull request to `main` (`.github/workflows/ci.yml`). The suite needs only `httpx` and no API keys. One LLM test is skipped when no provider key is present; the rest run fully offline.
 
 ## Repository layout
 
